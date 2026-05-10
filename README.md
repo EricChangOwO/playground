@@ -1,2 +1,2 @@
 # playground
-idk random static things here
+Blog GitHub Discussions and Issue ShortURL
